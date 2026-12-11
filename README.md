@@ -73,6 +73,10 @@ within the project notebooks.
 Dataset provenance, variable definitions, and usage conditions will
 be documented separately.
 
+For detailed dataset documentation, provenance, variable
+definitions, and data management policies, see the
+[Dataset Documentation](data/README.md).
+
 ## 5. Research Methodology
 
 1. Problem Definition
